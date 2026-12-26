@@ -1,0 +1,33 @@
+{
+ "n": 4578,
+ "name": "Home Escape Room Guide",
+ "function": "Interactive home escape room guide with educational guidance, myths and truths and FAQs",
+ "palette": "#e9ff70",
+ "layout": "stack",
+ "port": 45780,
+ "defaults": [
+  22.0,
+  5.5,
+  1.0,
+  6.0
+ ],
+ "result": [
+  16.5,
+  2.75,
+  11.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (escape room builds)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"48\" cy=\"48\" r=\"24\" fill=\"none\" stroke=\"#e9ff70\" stroke-width=\"7\"/><path d=\"M66 66 L98 98 M84 84 l12 -12 M94 94 l10 -10\" stroke=\"#e9ff70\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"48\" r=\"6\" fill=\"#e9ff70\"/></svg>"
+}
