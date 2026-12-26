@@ -1,0 +1,10 @@
+name: ara4578
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Escape Room Guide — Interactive home escape room guide with educational guidance, myths and truths and FAQs (ARA 4578, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4578:
+    main: src/main.cr
